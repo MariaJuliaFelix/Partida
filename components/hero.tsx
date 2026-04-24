@@ -59,7 +59,7 @@ export default function Hero(){
                         </div>
                         
                         {/* Card principal */}
-                        <div className="bg-white/20 backdrop-blur-md rounded-3xl p-6 shadow-2xl border border-white/30">
+                        <div className="bg-white/20 w-[600px] backdrop-blur-md rounded-3xl p-6 shadow-2xl border border-white/30">
                             {/* Header do card */}
                             <div className="bg-[#5B7FB8] rounded-2xl p-4 mb-4">
                                 <div className="flex items-center justify-between mb-2">
@@ -73,7 +73,7 @@ export default function Hero(){
                             </div>
                             
                             {/* Grid de placas */}
-                            <div className="grid grid-cols-3 gap-3 mb-4">
+                            <div className="grid grid-cols-3 gap-5 mb-4">
                                 {[
                                     { icon: 'P', label: 'PARE' },
                                     { icon: 'P', label: 'PROIBIDO' },
@@ -92,7 +92,7 @@ export default function Hero(){
                             </div>
                             
                             {/* Badge pontos */}
-                            <div className="bg-[#FF8C42] text-white px-4 py-2 rounded-full text-sm font-semibold text-center">
+                            <div className="absolute bg-[#FF8C42] w-[180px] text-white px-4 py-2 rounded-full text-sm font-semibold text-center">
                                 +250 pontos hoje!
                             </div>
                         </div>
