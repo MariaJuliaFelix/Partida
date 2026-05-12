@@ -1,36 +1,69 @@
+import { Brain, BookOpen, DollarSign, Smartphone, Road } from 'lucide-react';
+import InfoCard from './info-card'
+
 export default function CardsSection() {
   const cardsData = [
     {
-      icon: "📕",
+      icon: <BookOpen />,
       title: "Ensino passivo e chato",
       description: "Apostilas com dezenas de placas para decorar. Sem prática, sem contexto, sem engajamento.",
     },
     {
-      icon: "🧠",
+      icon: <Brain />,
       title: "Dificuldade de memorização",
       description: "Placas parecidas se confundem. Sem repetição espacada e prática ativa, o cérebro não fixa.",
     },
     {
-      icon: ,
-      title: "Reprovações custam caro"
+      icon: <DollarSign />,
+      title: "Reprovações custam caro",
+      description: "Cada reprovação significa mais aulas, mais taxas, mais tempo perdido. E mais frustração."
     }
   ];
 
-  function InfoCard({ icon, title, description }) {
-    return (
-      <div className="bg-white rounded-2xl shadow-md p-6">
-        <div className="mb-4">{icon}</div>
-        <h3 className="font-semibold">{title}</h3>
-        <p className="text-sm text-gray-600">{description}</p>
-      </div>
-    );
-  }
+
 
   return (
     <div className="flex gap-4">
+      <h1>Reprovar custa caro. <span>E é frustrante.</span></h1>
+      <p>Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova... branco total.</p>
       {cardsData.map((card, index) => (
         <InfoCard key={index} {...card} />
       ))}
     </div>
   );
 }
+
+
+
+export function Cards_Difference() {
+  const cardsData_Difference = [
+    {
+      icon: <Smartphone />,
+      title: "Gamificação Estilo Jogo",
+      description: "Experiência visual e interativa que lembra os melhores jogos mobile. Viciante, mas educativo.",
+    },
+    {
+      icon: <Brain />,
+      title: "Aprendizado Contextual",
+      description: "Cada placa é apresentada em situações reais de trânsito. Você aprende o significado, não decora.",
+    },
+    {
+      icon: <Road />,
+      title: "Preparação Real",
+      description: "Não apenas para passar na prova, mas para dirigir com segurança pelo resto da vida."
+    }
+  ];
+
+
+
+  return (
+    <div className="flex gap-4">
+      <h1>Por que somos diferentes</h1>
+      <p>Não somos apenas mais um app de estudos. Somos uma revolução no aprendizado.</p>
+      {cardsData_Difference.map((card, index) => (
+        <InfoCard key={index} {...card} />
+      ))}
+    </div>
+  );
+}
+
