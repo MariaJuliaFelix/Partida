@@ -3,13 +3,17 @@ export default function CardsSection() {
     {
       icon: "📕",
       title: "Ensino passivo e chato",
-      description: "Sem prática, sem contexto, sem engajamento.",
+      description: "Apostilas com dezenas de placas para decorar. Sem prática, sem contexto, sem engajamento.",
     },
     {
       icon: "🧠",
       title: "Dificuldade de memorização",
-      description: "Sem repetição espaçada, o cérebro não fixa.",
+      description: "Placas parecidas se confundem. Sem repetição espacada e prática ativa, o cérebro não fixa.",
     },
+    {
+      icon: ,
+      title: "Reprovações custam caro"
+    }
   ];
 
   function InfoCard({ icon, title, description }) {
