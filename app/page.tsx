@@ -1,5 +1,4 @@
 import Hero from "../components/hero";
-import Features from "@/components/features";
 import CardsSection, { Cards_Difference } from "@/components/card";
 
 export default function Home() {
@@ -8,7 +7,6 @@ export default function Home() {
       <Hero></Hero>
       <CardsSection></CardsSection>
       <Cards_Difference></Cards_Difference>
-      <Features></Features>
       
     </main>
   );
