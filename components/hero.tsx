@@ -59,7 +59,7 @@ export default function Hero(){
                         </div>
                         
                         {/* Card principal */}
-                        <div className="bg-white/20 w-[600px] backdrop-blur-md rounded-3xl p-6 shadow-2xl border border-white/30">
+                        <div className="bg-[orange]/30 w-[600px] backdrop-blur-md rounded-3xl p-6 shadow-10xl-[white] border border-white/20">
                             {/* Header do card */}
                             <div className="bg-[#5B7FB8] rounded-2xl p-4 mb-4">
                                 <div className="flex items-center justify-between mb-2">

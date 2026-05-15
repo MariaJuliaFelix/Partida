@@ -23,12 +23,18 @@ export default function CardsSection() {
 
 
   return (
-    <div className="flex gap-4">
-      <h1>Reprovar custa caro. <span>E é frustrante.</span></h1>
-      <p>Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova... branco total.</p>
-      {cardsData.map((card, index) => (
-        <InfoCard key={index} {...card} />
-      ))}
+    <div className="h-[500px] p-11 flex flex-col items-center justify-center">
+      <h1 className="text-5xl font-bold text-center">
+        Reprovar custa caro. <span className="text-[orange]">E é frustrante.</span>
+      </h1>
+      <p className="text-lg text-center mt-4">
+        Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova... branco total.
+      </p>
+      <div className="flex gap-8 w-[60%] h-auto  justify-center">
+        {cardsData.map((card, index) => (
+          <InfoCard key={index} {...card} />
+        ))}
+      </div>
     </div>
   );
 }
@@ -57,12 +63,14 @@ export function Cards_Difference() {
 
 
   return (
-    <div className="flex gap-4">
+    <div className="min-h-screen">
       <h1>Por que somos diferentes</h1>
       <p>Não somos apenas mais um app de estudos. Somos uma revolução no aprendizado.</p>
-      {cardsData_Difference.map((card, index) => (
-        <InfoCard key={index} {...card} />
-      ))}
+      <div className="flex gap-8 w-[50%]">
+        {cardsData_Difference.map((card, index) => (
+          <InfoCard key={index} {...card} />
+        ))}
+      </div>
     </div>
   );
 }
