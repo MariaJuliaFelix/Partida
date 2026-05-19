@@ -27,8 +27,8 @@ export default function CardsSection() {
       <h1 className="text-5xl font-bold text-center">
         Reprovar custa caro. <span className="text-[orange]">E é frustrante.</span>
       </h1>
-      <p className="text-lg text-center mt-4">
-        Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova... branco total.
+      <p className="text-lg text-center p-6 text-[20px] w-[50%]">
+        Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova... <span className="font-bold">branco total.</span>
       </p>
       <div className="flex gap-8 w-[60%] h-auto  justify-center">
         {cardsData.map((card, index) => (
