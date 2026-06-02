@@ -63,10 +63,14 @@ export function Cards_Difference() {
 
 
   return (
-    <div className="w-auto bg-cyan-600 h-[500px] p-11 flex flex-col items-center justify-center">
-      <h1 className='text-5xl font-bold text-center mt-8 pt-20 text-white'>Por que somos <span className='text-orange-500'>diferentes</span></h1>
-      <p className="text-white text-lg text-center p-6 text-[22px] w-[45%]">Não somos apenas mais um app de estudos. Somos uma revolução no aprendizado.</p>
-      <div className="flex gap-8 w-[60%] h-auto  justify-center text-white pb-20">
+    <div className="w-full bg-gradient-to-b from-[#7BA4D4] to-[#5B8BC4] py-20 px-6 flex flex-col items-center">
+      <h2 className="text-4xl md:text-5xl font-bold text-center text-[#fdfdfd]">
+        Por que somos <span className="text-orange-400">diferentes</span>
+      </h2>
+      <p className="text-[#1a2a44]/70 text-lg text-center mt-4 max-w-lg">
+        Não somos apenas mais um app de estudos. Somos uma revolução no aprendizado.
+      </p>
+      <div className="flex gap-6 mt-10 justify-center flex-wrap">
         {cardsData_Difference.map((card, index) => (
           <InfoCard key={index} {...card} />
         ))}
