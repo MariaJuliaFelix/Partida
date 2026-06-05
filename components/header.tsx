@@ -19,7 +19,7 @@ export default function Header() {
         <header className="fixed top-0 left-0 w-full z-50 bg-gray-200 shadow-md">
             <div className="flex items-center justify-between px-6 md:px-16 py-4">
                 <Link href="/">
-                    <Image src="/logo.png" alt="Partida" width={90} height={30}/>
+                    <Image src="/logo.png" alt="Partida" width={60} height={30}/>
                 </Link>
 
                 <nav className="hidden md:block">
