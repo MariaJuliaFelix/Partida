@@ -7,7 +7,7 @@ import Benefits from "@/components/benefits";
 export default function Home() {
   return (
     <main className="pt-20">
-      <Navbar></Navbar>
+      <Header></Header>
       <Hero></Hero>
       <CardsSection></CardsSection>
       <Steps />
