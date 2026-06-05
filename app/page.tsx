@@ -1,3 +1,4 @@
+import Header from "@/components/header";
 import Footer from "@/components/footer";
 import Hero from "@/components/hero";
 import CardsSection, { Cards_Difference } from "@/components/card";
@@ -10,9 +11,9 @@ export default function Home() {
       <Header></Header>
       <Hero></Hero>
       <CardsSection></CardsSection>
+      <Benefits />
       <Steps />
       <Cards_Difference></Cards_Difference>
-      <Benefits />
       <Footer></Footer>
     </main>
   );
