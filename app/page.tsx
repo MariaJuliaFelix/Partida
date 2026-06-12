@@ -4,6 +4,7 @@ import Hero from "@/components/hero";
 import CardsSection, { Cards_Difference } from "@/components/card";
 import Steps from "@/components/steps";
 import Benefits from "@/components/benefits";
+import DriveSchools from "@/components/drive-school";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <Benefits />
       <Steps />
       <Cards_Difference></Cards_Difference>
+      <DriveSchools></DriveSchools>
       <Footer></Footer>
     </main>
   );
