@@ -9,10 +9,10 @@ export default function Header() {
     const [menuOpen, setMenuOpen] = useState(false);
 
     const links = [
-        { name: "Solução", href: "#" },
-        { name: "Como Funciona", href: "#" },
-        { name: "Depoimentos", href: "#" },
-        { name: "Para Autoescolas", href: "#" },
+        { name: "Solução", href: "#solucao" },
+        { name: "Como Funciona", href: "#como-funciona" },
+        { name: "Depoimentos", href: "#depoimentos" },
+        { name: "Para Autoescolas", href: "#para-autoescolas" },
     ];
 
     return (
@@ -26,7 +26,7 @@ export default function Header() {
                     <ul className="hidden md:flex gap-8 text-gray-600 text-lg">
                         {links.map((link) => (
                             <li key={link.name}>
-                                <Link href={link.href} className="hover:text-[#5E7AC4] transition duration-200">{link.name}</Link>
+                                <Link href={link.href} className="hover:text-[#5E7AC4] transition duration-200" onClick={() => setMenuOpen(false)}>{link.name}</Link>
                             </li>
                         ))}
                     </ul>

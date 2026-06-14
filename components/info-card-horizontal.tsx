@@ -1,13 +1,13 @@
 import { ReactNode } from "react";
 
-interface InfoCardProps {
+interface InfoCardHorizontalProps {
     icon: ReactNode;
     iconBg: string;
     title: string;
     description: string;
 }
 
-export default function InfoCard({ icon, iconBg, title, description }: InfoCardProps) {
+export default function InfoCardHorizontal({ icon, iconBg, title, description }: InfoCardHorizontalProps) {
     return (
       <div className="bg-white rounded-2xl shadow-md p-7 ">
         <div className="flex items-center gap-4 mb-4">
