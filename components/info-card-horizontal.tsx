@@ -9,7 +9,7 @@ interface InfoCardHorizontalProps {
 
 export default function InfoCardHorizontal({ icon, iconBg, title, description }: InfoCardHorizontalProps) {
     return (
-      <div className="bg-white rounded-2xl shadow-md p-7 ">
+      <div className="bg-white rounded-2xl shadow-md p-7 m-5">
         <div className="flex items-center gap-4 mb-4">
           <div className={`w-14 h-14 rounded-xl flex items-center justify-center text-white ${iconBg}`}>{icon}</div>
           <div className="flex flex-col justify-center">

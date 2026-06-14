@@ -49,53 +49,53 @@ export default function Benefits(){
             </div>
         </div>
 
-        <div className="flex flex-col lg:flex-row gap-6 justify-center items-start mt-12">
-            <div className="">
+        <div className="flex flex-col lg:flex-row gap-6 justify-center items-center mt-12">
+            <div>
                 {cardsBenefits.map((card, index) => (
                     <InfoCardHorizontal key={index} {...card} />
                 ))}
             </div>
 
-            <div className="">
-                <div className="relative">
+            <div className="lg:w-[520px]">
+                <div className="relative h-full">
                     <div className="absolute -top-6 -right-6 bg-[#FF8C42] text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-lg z-20">
                         Acertou!
                     </div>
                     
-                    <div className="bg-gradient-to-br from-[#5E7AC4] to-[#86A3D8] rounded-3xl p-4 shadow-2xl border ">
-                        <div className="bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-4 mb-4">
-                            <div className="flex items-center justify-between mb-2 p-2">
-                                <span className="text-white font-semibold">Desafio Diário</span>
-                                <span className="text-[#FFB84D]"><Zap /></span>
+                    <div className="bg-gradient-to-br from-[#5E7AC4] to-[#86A3D8] rounded-3xl p-6 shadow-2xl border flex flex-col justify-between">
+                        <div className="bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-5 mb-4 flex-1">
+                            <div className="flex items-center justify-between mb-3 p-2">
+                                <span className="text-white font-semibold text-lg">Desafio Diário</span>
+                                <span className="text-[#FFB84D]"><Zap size={24} /></span>
                             </div>
-                            <div className="bg-white border border-slate-200 rounded-xl p-4 mb-4">
-                                <p className="mb-4 text-gray-700">Qual placa indica "Proibido estacionar"?</p>
-                                <div className="grid grid-cols-2 gap-3 mb-4">
+                            <div className="bg-white border border-slate-200 rounded-xl p-5 mb-4">
+                                <p className="mb-4 text-gray-700 text-base">Qual placa indica "Proibido estacionar"?</p>
+                                <div className="grid grid-cols-2 gap-4 mb-4">
                                     {[
                                         { label: 'A' },
                                         { label: 'B' },
                                         { label: 'C' },
                                         { label: 'D' },
                                     ].map((item, i) => (
-                                        <div key={i} className="bg-slate-100 border border-slate-300 rounded-xl p-4 flex flex-col items-center justify-center gap-2 shadow-md hover:bg-slate-200">
-                                            <span className="text-xs font-semibold text-gray-700">{item.label}</span>
+                                        <div key={i} className="bg-slate-100 border border-slate-300 rounded-xl p-5 flex flex-col items-center justify-center gap-2 shadow-md hover:bg-slate-200">
+                                            <span className="text-sm font-semibold text-gray-700">{item.label}</span>
                                         </div>
                                     ))}
                                 </div>
                             </div>
                             <div className="flex items-center mb-2 gap-2">
                                 <Clock strokeWidth={2} color="white" size={16} />
-                                <p className="text-white/80 text-xs">00:45 restantes</p>
+                                <p className="text-white/80 text-sm">00:45 restantes</p>
                             </div>
                         </div>
                         <div className="flex gap-4">
-                            <div className="flex-1 flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-4 mb-4">
-                                <span className="text-[#FFB84D] font-bold">156</span>
-                                <p className="text-white/80 text-xs">Placas dominadas</p>
+                            <div className="flex-1 flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-5">
+                                <span className="text-[#FFB84D] font-bold text-lg">156</span>
+                                <p className="text-white/80 text-sm">Placas dominadas</p>
                             </div>
-                            <div className="flex-1 flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-4 mb-4">
-                                <span className="text-[#FFB84D] font-bold">92%</span>
-                                <p className="text-white/80 text-xs">Precisão</p>
+                            <div className="flex-1 flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-5">
+                                <span className="text-[#FFB84D] font-bold text-lg">92%</span>
+                                <p className="text-white/80 text-sm">Precisão</p>
                             </div>
                         </div>
                     </div>
