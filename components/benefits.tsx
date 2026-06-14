@@ -1,5 +1,5 @@
 import {Rocket, Zap, Trophy, Target, Brain, Clock} from 'lucide-react';
-import InfoCard from './info-card-horizontal';
+import InfoCardHorizontal from './info-card-horizontal';
 
 export default function Benefits(){
     const cardsBenefits = [
@@ -52,7 +52,7 @@ export default function Benefits(){
         <div className="flex flex-col lg:flex-row gap-6 justify-center items-start mt-12">
             <div className="">
                 {cardsBenefits.map((card, index) => (
-                    <InfoCard key={index} {...card} />
+                    <InfoCardHorizontal key={index} {...card} />
                 ))}
             </div>
 

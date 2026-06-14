@@ -12,4 +12,12 @@
   body {
     @apply font-sans antialiased;
   }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  [id] {
+    scroll-margin-top: 80px;
+  }
 }
