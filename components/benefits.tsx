@@ -1,6 +1,7 @@
-import { Rocket, Zap, Trophy, Target, Brain, Clock } from "lucide-react";
+import { Rocket, Zap, Trophy, Target, Brain } from "lucide-react";
 import InfoCardHorizontal from "./info-card-horizontal";
 import Reveal from "./reveal";
+import SignQuiz from "./sign-quiz";
 
 const cardsBenefits = [
   {
@@ -28,8 +29,6 @@ const cardsBenefits = [
     description: "Repetição espaçada e técnicas comprovadas para fixar o conhecimento.",
   },
 ];
-
-const opcoes = ["A", "B", "C", "D"];
 
 export default function Benefits() {
   return (
@@ -60,49 +59,7 @@ export default function Benefits() {
         </div>
 
         <Reveal direction="right" delay={150} className="w-full max-w-[520px]">
-          <div className="relative">
-            <div className="absolute -top-4 right-4 sm:-top-6 sm:-right-6 animate-float motion-reduce:animate-none bg-[#FF8C42] text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-lg z-20">
-              Acertou!
-            </div>
-
-            <div className="bg-gradient-to-br from-[#5E7AC4] to-[#86A3D8] rounded-3xl p-4 sm:p-6 shadow-2xl border flex flex-col justify-between">
-              <div className="bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-3 sm:p-5 mb-4 flex-1">
-                <div className="flex items-center justify-between mb-3 p-2">
-                  <span className="text-white font-semibold text-lg">Desafio Diário</span>
-                  <span className="text-[#FFB84D]">
-                    <Zap size={24} />
-                  </span>
-                </div>
-                <div className="bg-white border border-slate-200 rounded-xl p-4 sm:p-5 mb-4">
-                  <p className="mb-4 text-gray-700 text-base">Qual placa indica &ldquo;Proibido estacionar&rdquo;?</p>
-                  <div className="grid grid-cols-2 gap-3 sm:gap-4 mb-2">
-                    {opcoes.map((label) => (
-                      <div
-                        key={label}
-                        className="bg-slate-100 border border-slate-300 rounded-xl p-4 sm:p-5 flex flex-col items-center justify-center gap-2 shadow-md transition duration-200 hover:bg-slate-200 hover:scale-[1.03] cursor-pointer"
-                      >
-                        <span className="text-sm font-semibold text-gray-700">{label}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                <div className="flex items-center mb-2 gap-2">
-                  <Clock strokeWidth={2} color="white" size={16} />
-                  <p className="text-white/80 text-sm">00:45 restantes</p>
-                </div>
-              </div>
-              <div className="flex gap-3 sm:gap-4">
-                <div className="flex-1 flex flex-col items-center justify-center text-center bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-4 sm:p-5">
-                  <span className="text-[#FFB84D] font-bold text-lg">156</span>
-                  <p className="text-white/80 text-sm">Placas dominadas</p>
-                </div>
-                <div className="flex-1 flex flex-col items-center justify-center text-center bg-white/10 backdrop-blur-sm shadow-md shadow-black/5 rounded-2xl p-4 sm:p-5">
-                  <span className="text-[#FFB84D] font-bold text-lg">92%</span>
-                  <p className="text-white/80 text-sm">Precisão</p>
-                </div>
-              </div>
-            </div>
-          </div>
+          <SignQuiz />
         </Reveal>
       </div>
     </section>
