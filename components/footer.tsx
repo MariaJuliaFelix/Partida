@@ -1,11 +1,13 @@
 import Image from 'next/image';
 import { Download, Play, CircleCheck } from 'lucide-react';
+import Reveal from './reveal';
 
 export default function Footer() {
   return (
     <footer>
       {/* CTA Section */}
-      <div className="bg-gradient-to-b from-[#3b5998] to-[#1e3a5f] w-full py-20 flex flex-col items-center text-center px-6">
+      <div className="bg-gradient-to-b from-[#3b5998] to-[#1e3a5f] w-full py-20 px-6">
+        <Reveal className="flex flex-col items-center text-center">
         <h2 className="text-3xl md:text-5xl font-bold text-white max-w-xl">
           Comece agora e <span className="text-orange-400 italic">passe com confiança</span>
         </h2>
@@ -14,7 +16,7 @@ export default function Footer() {
         </p>
 
         <div className="flex gap-4 mt-8 flex-wrap justify-center">
-          <button className="bg-orange-400 hover:bg-orange-500 text-white font-semibold px-8 py-3 rounded-full flex items-center gap-2 transition">
+          <button className="bg-orange-400 hover:bg-orange-500 text-white font-semibold px-8 py-3 rounded-full flex items-center gap-2 shadow-lg shadow-orange-400/30 transition duration-300 hover:-translate-y-0.5">
             <Download size={18} />
             Baixar App Grátis
             <span>&rsaquo;</span>
@@ -30,6 +32,7 @@ export default function Footer() {
           <span className="flex items-center gap-1"><CircleCheck size={14} /> Sem cartão de crédito</span>
           <span className="flex items-center gap-1"><CircleCheck size={14} /> Cancele quando quiser</span>
         </div>
+        </Reveal>
       </div>
 
       {/* Footer Links */}

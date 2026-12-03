@@ -1,4 +1,5 @@
 import { Star, Quote } from 'lucide-react';
+import Reveal from './reveal';
 
 const testimonials = [
   {
@@ -33,7 +34,7 @@ export default function Testimonials() {
     <section className="bg-[#eef2f7] py-16 px-6">
       <div className="max-w-5xl mx-auto">
 
-        <div className="text-center mb-12">
+        <Reveal className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e3a5f]">
             O que nossos alunos{' '}
             <span className="text-[#5B7FB8]">estão dizendo</span>
@@ -41,11 +42,12 @@ export default function Testimonials() {
           <p className="text-slate-500 mt-3 text-base">
             Milhares de aprovações e histórias de sucesso
           </p>
-        </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
-          {testimonials.map(({ initials, name, sub, text }) => (
-            <div key={name} className="bg-white rounded-2xl p-6 shadow-sm">
+          {testimonials.map(({ initials, name, sub, text }, i) => (
+            <Reveal key={name} delay={i * 120}>
+            <div className="bg-white rounded-2xl p-6 shadow-sm h-full transition duration-300 hover:-translate-y-1 hover:shadow-xl">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-11 h-11 rounded-full bg-[#5B7FB8] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">
                   {initials}
@@ -66,15 +68,18 @@ export default function Testimonials() {
 
               <p className="text-sm text-slate-500 leading-relaxed">&ldquo;{text}&rdquo;</p>
             </div>
+            </Reveal>
           ))}
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {stats.map(({ value, label }) => (
-            <div key={label} className="bg-white rounded-2xl p-5 text-center shadow-sm">
+          {stats.map(({ value, label }, i) => (
+            <Reveal key={label} delay={i * 100}>
+            <div className="bg-white rounded-2xl p-5 text-center shadow-sm h-full transition duration-300 hover:-translate-y-1 hover:shadow-lg">
               <p className="text-2xl font-extrabold text-[#5B7FB8]">{value}</p>
               <p className="text-sm text-slate-500 mt-1">{label}</p>
             </div>
+            </Reveal>
           ))}
         </div>
 
