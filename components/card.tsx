@@ -1,5 +1,5 @@
-import { Brain, BookOpen, DollarSign, Smartphone, Road } from 'lucide-react';
-import InfoCard from './info-card'
+import { Brain, BookOpen, DollarSign, Smartphone, Route } from "lucide-react";
+import InfoCard from "./info-card";
 
 export default function CardsSection() {
   const cardsData = [
@@ -11,35 +11,32 @@ export default function CardsSection() {
     {
       icon: <Brain />,
       title: "Dificuldade de memorização",
-      description: "Placas parecidas se confundem. Sem repetição espacada e prática ativa, o cérebro não fixa.",
+      description: "Placas parecidas se confundem. Sem repetição espaçada e prática ativa, o cérebro não fixa.",
     },
     {
       icon: <DollarSign />,
       title: "Reprovações custam caro",
-      description: "Cada reprovação significa mais aulas, mais taxas, mais tempo perdido. E mais frustração."
-    }
+      description: "Cada reprovação significa mais aulas, mais taxas, mais tempo perdido. E mais frustração.",
+    },
   ];
 
-
-
   return (
-    <div className="h-[500px] p-11 flex flex-col items-center justify-center">
-      <h1 className="text-5xl font-bold text-center mt-8">
-        Reprovar custa caro. <span className="text-[orange]">E é frustrante.</span>
-      </h1>
-      <p className="text-lg text-center p-6 text-[22px] text-gray-600 w-[45%]">
-        Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova... <span className="font-bold">branco total.</span>
+    <section className="py-16 md:py-20 px-6 flex flex-col items-center">
+      <h2 className="text-3xl md:text-5xl font-bold text-center text-[#0F172A] max-w-3xl leading-tight">
+        Reprovar custa caro. <span className="text-orange-400">E é frustrante.</span>
+      </h2>
+      <p className="text-lg md:text-xl text-center text-gray-600 max-w-2xl mt-6">
+        Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova...{" "}
+        <span className="font-bold">branco total.</span>
       </p>
-      <div className="flex gap-8 w-[60%] h-auto  justify-center">
-        {cardsData.map((card, index) => (
-          <InfoCard key={index} {...card} />
+      <div className="flex flex-wrap gap-6 mt-10 justify-center w-full">
+        {cardsData.map((card) => (
+          <InfoCard key={card.title} {...card} />
         ))}
       </div>
-    </div>
+    </section>
   );
 }
-
-
 
 export function Cards_Difference() {
   const cardsData_Difference = [
@@ -54,28 +51,25 @@ export function Cards_Difference() {
       description: "Cada placa é apresentada em situações reais de trânsito. Você aprende o significado, não decora.",
     },
     {
-      icon: <Road />,
+      icon: <Route />,
       title: "Preparação Real",
-      description: "Não apenas para passar na prova, mas para dirigir com segurança pelo resto da vida."
-    }
+      description: "Não apenas para passar na prova, mas para dirigir com segurança pelo resto da vida.",
+    },
   ];
 
-
-
   return (
-    <div className="w-full bg-gradient-to-b from-[#7BA4D4] to-[#5B8BC4] py-20 px-6 flex flex-col items-center">
-      <h2 className="text-4xl md:text-5xl font-bold text-center text-[#fdfdfd]">
+    <section className="w-full bg-gradient-to-b from-[#7BA4D4] to-[#5B8BC4] py-16 md:py-20 px-6 flex flex-col items-center">
+      <h2 className="text-3xl md:text-5xl font-bold text-center text-white">
         Por que somos <span className="text-orange-400">diferentes</span>
       </h2>
-      <p className="text-[#1a2a44]/70 text-lg text-center mt-4 max-w-lg">
+      <p className="text-white/85 text-lg text-center mt-4 max-w-lg">
         Não somos apenas mais um app de estudos. Somos uma revolução no aprendizado.
       </p>
-      <div className="flex gap-6 mt-10 justify-center flex-wrap">
-        {cardsData_Difference.map((card, index) => (
-          <InfoCard key={index} {...card} />
+      <div className="flex gap-6 mt-10 justify-center flex-wrap w-full">
+        {cardsData_Difference.map((card) => (
+          <InfoCard key={card.title} {...card} />
         ))}
       </div>
-    </div>
+    </section>
   );
 }
-
