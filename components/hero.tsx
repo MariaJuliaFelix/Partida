@@ -1,3 +1,5 @@
+import Reveal from "./reveal";
+
 const placas = [
     { icon: "P", label: "PARE" },
     { icon: "P", label: "PROIBIDO" },
@@ -15,7 +17,7 @@ export default function Hero() {
 
             <div className="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
                 {/* Lado esquerdo - Texto */}
-                <div className="text-white space-y-6 text-center lg:text-left">
+                <Reveal direction="left" className="text-white space-y-6 text-center lg:text-left">
                     {/* Badge */}
                     <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm">
                         <span className="text-xl">✓</span>
@@ -31,7 +33,7 @@ export default function Hero() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center lg:justify-start">
-                        <button className="bg-[#FF8C42] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#FF7A2E] transition-all shadow-lg flex items-center justify-center gap-2">
+                        <button className="bg-[#FF8C42] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#FF7A2E] transition-all duration-300 shadow-lg shadow-[#FF8C42]/30 hover:-translate-y-0.5 flex items-center justify-center gap-2">
                             <span>↓</span>
                             Baixar App Grátis
                         </button>
@@ -61,10 +63,10 @@ export default function Hero() {
                             <div className="w-10 h-10 rounded-full bg-white/30 border-2 border-white -ml-3 flex items-center justify-center text-xs">+5</div>
                         </div>
                     </div>
-                </div>
+                </Reveal>
 
-                <div className="flex items-center justify-center w-full">
-                    <div className="relative w-full max-w-[600px]">
+                <Reveal direction="right" delay={200} className="flex items-center justify-center w-full">
+                    <div className="relative w-full max-w-[600px] animate-float-slow motion-reduce:animate-none">
                         {/* Badge "Sequência 7 dias" */}
                         <div className="absolute -top-4 right-4 sm:right-8 bg-[#FF8C42] text-white px-4 py-2 rounded-full text-xs sm:text-sm font-semibold shadow-lg z-20">
                             Sequência 7 dias
@@ -87,7 +89,7 @@ export default function Hero() {
                             {/* Grid de placas */}
                             <div className="grid grid-cols-3 gap-2 sm:gap-5">
                                 {placas.map((item) => (
-                                    <div key={item.label} className="bg-white rounded-xl p-2 sm:p-4 flex flex-col items-center justify-center gap-2 shadow-md">
+                                    <div key={item.label} className="bg-white rounded-xl p-2 sm:p-4 flex flex-col items-center justify-center gap-2 shadow-md transition duration-300 hover:scale-105 hover:-rotate-2 hover:shadow-lg">
                                         <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#FF8C42] rounded-lg flex items-center justify-center text-white font-bold text-lg sm:text-xl">
                                             {item.icon}
                                         </div>
@@ -102,7 +104,7 @@ export default function Hero() {
                             +250 pontos hoje!
                         </div>
                     </div>
-                </div>
+                </Reveal>
             </div>
         </section>
     );
