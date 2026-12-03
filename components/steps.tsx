@@ -33,17 +33,17 @@ const stepsData = [
 
 export default function Steps() {
   return (
-    <section className="py-20 px-6 flex flex-col items-center bg-[#f5f5f5]">
-      <h2 className="text-4xl md:text-5xl font-bold text-center text-[#1a2a44]">
-        Como funciona em <span className="text-[#1a2a44]">4 passos simples</span>
+    <section className="py-16 md:py-20 px-6 flex flex-col items-center bg-[#f5f5f5]">
+      <h2 className="text-3xl md:text-5xl font-bold text-center text-[#1a2a44]">
+        Como funciona em <span className="text-orange-400">4 passos simples</span>
       </h2>
-      <p className="text-gray-500 text-lg mt-4">
+      <p className="text-gray-500 text-lg mt-4 text-center">
         Do zero ao domínio completo das placas de trânsito
       </p>
 
       <div className="flex gap-4 mt-12 flex-wrap justify-center">
         {stepsData.map((item, index) => (
-          <div key={index} className="relative bg-white rounded-2xl p-6 w-60 shadow-sm">
+          <div key={index} className="relative bg-white rounded-2xl p-6 w-full max-w-xs sm:w-60 shadow-sm">
             {index < stepsData.length - 1 && (
               <span className="absolute top-1/2 -right-3 text-gray-300 text-xl hidden md:block">&rsaquo;</span>
             )}

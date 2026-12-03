@@ -4,29 +4,31 @@ import Hero from "@/components/hero";
 import CardsSection, { Cards_Difference } from "@/components/card";
 import Steps from "@/components/steps";
 import Benefits from "@/components/benefits";
-import ForDrivingSchools from "@/components/for-driving-schools"; 
-import Testimonials from "@/components/testimonials"
+import ForDrivingSchools from "@/components/for-driving-schools";
+import Testimonials from "@/components/testimonials";
 
 export default function Home() {
   return (
-    <main className="pt-20">
-      <Header></Header>
-      <Hero></Hero>
-      <CardsSection></CardsSection>
-      <section id="solucao">
-        <Benefits />
-      </section>
-      <section id="como-funciona">
-        <Steps />
-      </section>
-      <Cards_Difference></Cards_Difference>
-      <section id="depoimentos">
-        <Testimonials />
-      </section>
-      <section id="para-autoescolas">
-        <ForDrivingSchools />
-      </section>
-      <Footer></Footer>
-    </main>
+    <>
+      <Header />
+      <main className="pt-[76px] overflow-x-hidden">
+        <Hero />
+        <CardsSection />
+        <section id="solucao">
+          <Benefits />
+        </section>
+        <section id="como-funciona">
+          <Steps />
+        </section>
+        <Cards_Difference />
+        <section id="depoimentos">
+          <Testimonials />
+        </section>
+        <section id="para-autoescolas">
+          <ForDrivingSchools />
+        </section>
+      </main>
+      <Footer />
+    </>
   );
 }

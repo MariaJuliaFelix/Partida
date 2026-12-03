@@ -8,7 +8,7 @@ interface InfoCardProps {
 
 export default function InfoCard({ icon, title, description }: InfoCardProps) {
   return (
-    <div className="bg-white/30 backdrop-blur-sm rounded-2xl p-7 w-72">
+    <div className="bg-white/30 backdrop-blur-sm rounded-2xl p-7 w-full max-w-xs sm:w-72 shadow-sm ring-1 ring-black/5">
       <div className="w-12 h-12 rounded-xl bg-orange-400 flex items-center justify-center mb-4 shadow-md text-white">
         {icon}
       </div>
