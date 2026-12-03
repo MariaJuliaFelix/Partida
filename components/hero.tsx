@@ -1,12 +1,13 @@
 import Reveal from "./reveal";
+import TrafficSign, { type SignId } from "./traffic-signs";
 
-const placas = [
-    { icon: "P", label: "PARE" },
-    { icon: "P", label: "PROIBIDO" },
-    { icon: "⚠", label: "ATENÇÃO" },
-    { icon: "V", label: "VIA" },
-    { icon: "E", label: "ESCOLA" },
-    { icon: "C", label: "CURVA" },
+const placas: { id: SignId; label: string; done: boolean }[] = [
+    { id: "pare", label: "Pare", done: true },
+    { id: "proibido-estacionar", label: "Proibido estacionar", done: true },
+    { id: "velocidade-60", label: "Velocidade máx.", done: true },
+    { id: "curva-direita", label: "Curva à direita", done: true },
+    { id: "semaforo", label: "Semáforo", done: false },
+    { id: "lombada", label: "Lombada", done: false },
 ];
 
 export default function Hero() {
@@ -73,9 +74,9 @@ export default function Hero() {
                         </div>
 
                         {/* Card principal */}
-                        <div className="bg-orange-400/30 w-full backdrop-blur-md rounded-3xl p-4 sm:p-6 pb-10 sm:pb-12 shadow-2xl border border-white/20">
+                        <div className="bg-white/15 w-full backdrop-blur-md rounded-3xl p-4 sm:p-6 pb-10 sm:pb-12 shadow-2xl shadow-[#1e3a5f]/30 ring-1 ring-white/30">
                             {/* Header do card */}
-                            <div className="bg-[#5B7FB8] rounded-2xl p-4 mb-4">
+                            <div className="bg-[#1e3a5f]/60 rounded-2xl p-4 mb-4 ring-1 ring-white/10">
                                 <div className="flex items-center justify-between mb-2">
                                     <span className="text-white font-semibold">Nível 12</span>
                                     <span className="text-[#FFB84D]">🏆</span>
@@ -89,11 +90,19 @@ export default function Hero() {
                             {/* Grid de placas */}
                             <div className="grid grid-cols-3 gap-2 sm:gap-5">
                                 {placas.map((item) => (
-                                    <div key={item.label} className="bg-white rounded-xl p-2 sm:p-4 flex flex-col items-center justify-center gap-2 shadow-md transition duration-300 hover:scale-105 hover:-rotate-2 hover:shadow-lg">
-                                        <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#FF8C42] rounded-lg flex items-center justify-center text-white font-bold text-lg sm:text-xl">
-                                            {item.icon}
-                                        </div>
-                                        <span className="text-[10px] sm:text-xs font-semibold text-gray-700">{item.label}</span>
+                                    <div
+                                        key={item.id}
+                                        className={`relative bg-white rounded-xl p-2 sm:p-4 flex flex-col items-center justify-center gap-2 shadow-md transition duration-300 hover:scale-105 hover:-rotate-2 hover:shadow-lg ${
+                                            item.done ? "" : "opacity-70"
+                                        }`}
+                                    >
+                                        {item.done && (
+                                            <span className="absolute top-1.5 right-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#22C55E] text-[9px] font-bold text-white" aria-label="Dominada">
+                                                ✓
+                                            </span>
+                                        )}
+                                        <TrafficSign id={item.id} className="w-11 h-11 sm:w-14 sm:h-14" />
+                                        <span className="text-[10px] sm:text-xs font-semibold text-gray-700 text-center leading-tight">{item.label}</span>
                                     </div>
                                 ))}
                             </div>
