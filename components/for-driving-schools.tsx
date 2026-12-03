@@ -22,7 +22,8 @@ const checklist = [
 
 export default function ForDrivingSchools() {
   return (
-    <section className="bg-gradient-to-br from-[#5B7FB8] to-[#7B9FD8] rounded-3xl p-12 mx-64 my-12">
+    <div className="px-4 sm:px-6 py-12">
+    <div className="bg-gradient-to-br from-[#5B7FB8] to-[#7B9FD8] rounded-3xl p-6 sm:p-10 lg:p-12 max-w-6xl mx-auto">
       <div className="flex flex-col lg:flex-row gap-12 items-center">
         <div className="flex-1">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm text-white font-medium mb-6">
@@ -30,7 +31,7 @@ export default function ForDrivingSchools() {
             <span>Para Autoescolas</span>
           </div>
 
-          <h2 className="text-4xl font-extrabold text-white leading-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-white leading-tight mb-4">
             Diferencie sua<br />autoescola com<br />tecnologia
           </h2>
 
@@ -41,14 +42,14 @@ export default function ForDrivingSchools() {
 
           <ul className="flex flex-col gap-3 mb-8">
             {checklist.map((item) => (
-              <li key={item} className="flex items-center gap-3 text-sm text-white/90">
+              <li key={item} className="flex items-start gap-3 text-sm text-white/90">
                 <CircleCheck className="w-5 h-5 text-[#FFB84D] flex-shrink-0" />
                 {item}
               </li>
             ))}
           </ul>
 
-          <button className="inline-flex items-center gap-2 bg-[#ff8c42] hover:bg-[#FF7A2E] transition-colors text-white font-bold text-sm px-7 py-3.5 rounded-xl">
+          <button className="w-full sm:w-auto justify-center inline-flex items-center gap-2 bg-[#ff8c42] hover:bg-[#FF7A2E] transition-colors text-white font-bold text-sm px-7 py-3.5 rounded-xl">
             Solicitar Parceria
             <span>›</span>
           </button>
@@ -88,6 +89,7 @@ export default function ForDrivingSchools() {
             </div>
             </div>
         </div>
-    </section>
+    </div>
+    </div>
   );
 }
