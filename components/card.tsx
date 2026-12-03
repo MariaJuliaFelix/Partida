@@ -1,5 +1,6 @@
 import { Brain, BookOpen, DollarSign, Smartphone, Route } from "lucide-react";
 import InfoCard from "./info-card";
+import Reveal from "./reveal";
 
 export default function CardsSection() {
   const cardsData = [
@@ -22,6 +23,7 @@ export default function CardsSection() {
 
   return (
     <section className="py-16 md:py-20 px-6 flex flex-col items-center">
+      <Reveal className="flex flex-col items-center">
       <h2 className="text-3xl md:text-5xl font-bold text-center text-[#0F172A] max-w-3xl leading-tight">
         Reprovar custa caro. <span className="text-orange-400">E é frustrante.</span>
       </h2>
@@ -29,9 +31,12 @@ export default function CardsSection() {
         Você estuda horas com apostilas chatas, tenta decorar placas sem contexto, e na hora da prova...{" "}
         <span className="font-bold">branco total.</span>
       </p>
+      </Reveal>
       <div className="flex flex-wrap gap-6 mt-10 justify-center w-full">
-        {cardsData.map((card) => (
-          <InfoCard key={card.title} {...card} />
+        {cardsData.map((card, i) => (
+          <Reveal key={card.title} delay={i * 120} className="w-full max-w-xs sm:w-72">
+            <InfoCard {...card} />
+          </Reveal>
         ))}
       </div>
     </section>
@@ -59,15 +64,19 @@ export function Cards_Difference() {
 
   return (
     <section className="w-full bg-gradient-to-b from-[#7BA4D4] to-[#5B8BC4] py-16 md:py-20 px-6 flex flex-col items-center">
+      <Reveal className="flex flex-col items-center">
       <h2 className="text-3xl md:text-5xl font-bold text-center text-white">
         Por que somos <span className="text-orange-400">diferentes</span>
       </h2>
       <p className="text-white/85 text-lg text-center mt-4 max-w-lg">
         Não somos apenas mais um app de estudos. Somos uma revolução no aprendizado.
       </p>
+      </Reveal>
       <div className="flex gap-6 mt-10 justify-center flex-wrap w-full">
-        {cardsData_Difference.map((card) => (
-          <InfoCard key={card.title} {...card} />
+        {cardsData_Difference.map((card, i) => (
+          <Reveal key={card.title} delay={i * 120} className="w-full max-w-xs sm:w-72">
+            <InfoCard {...card} />
+          </Reveal>
         ))}
       </div>
     </section>
