@@ -1,11 +1,12 @@
-import { Download, Play, CheckCircle } from 'lucide-react';
+import Image from 'next/image';
+import { Download, Play, CircleCheck } from 'lucide-react';
 
 export default function Footer() {
   return (
     <footer>
       {/* CTA Section */}
       <div className="bg-gradient-to-b from-[#3b5998] to-[#1e3a5f] w-full py-20 flex flex-col items-center text-center px-6">
-        <h2 className="text-4xl md:text-5xl font-bold text-white max-w-xl">
+        <h2 className="text-3xl md:text-5xl font-bold text-white max-w-xl">
           Comece agora e <span className="text-orange-400 italic">passe com confiança</span>
         </h2>
         <p className="text-white/80 text-lg mt-4 max-w-lg">
@@ -18,16 +19,16 @@ export default function Footer() {
             Baixar App Grátis
             <span>&rsaquo;</span>
           </button>
-          <button className="border border-white/40 text-white font-semibold px-8 py-3 rounded-full flex items-center gap-2 hover:bg-white/10 transition">
+          <a href="#como-funciona" className="border border-white/40 text-white font-semibold px-8 py-3 rounded-full flex items-center gap-2 hover:bg-white/10 transition">
             <Play size={18} />
-            Assistir Demo
-          </button>
+            Ver Como Funciona
+          </a>
         </div>
 
         <div className="flex gap-6 mt-6 text-white/70 text-sm flex-wrap justify-center">
-          <span className="flex items-center gap-1"><CheckCircle size={14} /> Grátis para começar</span>
-          <span className="flex items-center gap-1"><CheckCircle size={14} /> Sem cartão de crédito</span>
-          <span className="flex items-center gap-1"><CheckCircle size={14} /> Cancele quando quiser</span>
+          <span className="flex items-center gap-1"><CircleCheck size={14} /> Grátis para começar</span>
+          <span className="flex items-center gap-1"><CircleCheck size={14} /> Sem cartão de crédito</span>
+          <span className="flex items-center gap-1"><CircleCheck size={14} /> Cancele quando quiser</span>
         </div>
       </div>
 
@@ -36,16 +37,16 @@ export default function Footer() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-10">
           {/* Logo + description */}
           <div className="max-w-xs">
-            <div className="w-10 h-10 bg-orange-400 rounded-lg mb-3"></div>
+            <Image src="/logo.png" alt="Partida" width={48} height={48} className="mb-3" />
             <p className="text-sm text-gray-400">O jeito mais inteligente de aprender placas de trânsito.</p>
           </div>
 
           {/* Links columns */}
-          <div className="flex gap-16">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-16">
             <div>
               <h4 className="font-semibold mb-3">Produto</h4>
               <ul className="space-y-2 text-sm text-gray-400">
-                <li><a href="#" className="hover:text-white transition">Funcionalidades</a></li>
+                <li><a href="#solucao" className="hover:text-white transition">Funcionalidades</a></li>
                 <li><a href="#" className="hover:text-white transition">Preços</a></li>
                 <li><a href="#" className="hover:text-white transition">FAQ</a></li>
               </ul>
@@ -54,7 +55,7 @@ export default function Footer() {
               <h4 className="font-semibold mb-3">Empresa</h4>
               <ul className="space-y-2 text-sm text-gray-400">
                 <li><a href="#" className="hover:text-white transition">Sobre nós</a></li>
-                <li><a href="#" className="hover:text-white transition">Parcerias</a></li>
+                <li><a href="#para-autoescolas" className="hover:text-white transition">Parcerias</a></li>
                 <li><a href="#" className="hover:text-white transition">Contato</a></li>
               </ul>
             </div>

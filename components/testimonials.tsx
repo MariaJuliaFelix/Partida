@@ -34,7 +34,7 @@ export default function Testimonials() {
       <div className="max-w-5xl mx-auto">
 
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-extrabold text-[#1e3a5f]">
+          <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e3a5f]">
             O que nossos alunos{' '}
             <span className="text-[#5B7FB8]">estão dizendo</span>
           </h2>
@@ -64,7 +64,7 @@ export default function Testimonials() {
 
               <Quote className="w-6 h-6 text-[#d1ddf0] mb-2" />
 
-              <p className="text-sm text-slate-500 leading-relaxed">"{text}"</p>
+              <p className="text-sm text-slate-500 leading-relaxed">&ldquo;{text}&rdquo;</p>
             </div>
           ))}
         </div>
