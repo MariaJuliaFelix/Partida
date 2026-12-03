@@ -1,5 +1,6 @@
 import { Rocket, Zap, Trophy, Target, Brain, Clock } from "lucide-react";
 import InfoCardHorizontal from "./info-card-horizontal";
+import Reveal from "./reveal";
 
 const cardsBenefits = [
   {
@@ -33,7 +34,7 @@ const opcoes = ["A", "B", "C", "D"];
 export default function Benefits() {
   return (
     <section className="bg-[#F1F5F9] w-full py-16 px-4 sm:px-6 overflow-hidden">
-      <div className="flex flex-col justify-center items-center gap-8">
+      <Reveal className="flex flex-col justify-center items-center gap-8">
         <div className="bg-[#ECFDF3] gap-2 px-4 py-2 rounded-full text-sm inline-flex items-center justify-center">
           <Rocket strokeWidth={2} color="#22C55E" size={18} />
           <span className="text-[#22C55E] font-semibold">Solução Inteligente</span>
@@ -47,18 +48,20 @@ export default function Benefits() {
             Nosso app transforma o aprendizado de placas em uma experiência gamificada, interativa e eficaz.
           </p>
         </div>
-      </div>
+      </Reveal>
 
       <div className="max-w-6xl mx-auto flex flex-col lg:flex-row gap-10 lg:gap-12 justify-center items-center mt-12">
         <div className="w-full max-w-xl flex flex-col gap-4">
-          {cardsBenefits.map((card) => (
-            <InfoCardHorizontal key={card.title} {...card} />
+          {cardsBenefits.map((card, i) => (
+            <Reveal key={card.title} direction="left" delay={i * 100}>
+              <InfoCardHorizontal {...card} />
+            </Reveal>
           ))}
         </div>
 
-        <div className="w-full max-w-[520px]">
+        <Reveal direction="right" delay={150} className="w-full max-w-[520px]">
           <div className="relative">
-            <div className="absolute -top-4 right-4 sm:-top-6 sm:-right-6 bg-[#FF8C42] text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-lg z-20">
+            <div className="absolute -top-4 right-4 sm:-top-6 sm:-right-6 animate-float motion-reduce:animate-none bg-[#FF8C42] text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-lg z-20">
               Acertou!
             </div>
 
@@ -76,7 +79,7 @@ export default function Benefits() {
                     {opcoes.map((label) => (
                       <div
                         key={label}
-                        className="bg-slate-100 border border-slate-300 rounded-xl p-4 sm:p-5 flex flex-col items-center justify-center gap-2 shadow-md hover:bg-slate-200"
+                        className="bg-slate-100 border border-slate-300 rounded-xl p-4 sm:p-5 flex flex-col items-center justify-center gap-2 shadow-md transition duration-200 hover:bg-slate-200 hover:scale-[1.03] cursor-pointer"
                       >
                         <span className="text-sm font-semibold text-gray-700">{label}</span>
                       </div>
@@ -100,7 +103,7 @@ export default function Benefits() {
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );
